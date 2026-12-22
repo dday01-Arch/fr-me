@@ -11,8 +11,8 @@
 | Dokumen requirement | `01-requirements/functional/K01-penerimaan-donasi/FR-PD-05-pengiriman-data-donasi-terkonfirmasi-ke-subsistem-hilir/` (`bpmn.xml`, `field-validation.md`, `user-story.md`) |
 | Fokus Pengujian | Cross-check payload (UU PDP & reversal), retry/backoff konsumen hilir, idempotensi polling/query |
 | Prioritas Pengujian | Must Have / Tinggi |
-| Versi Dokumen | 1.1 |
-| Tanggal | 20 Desember 2026 |
+| Versi Dokumen | 1.2 |
+| Tanggal | 21 Desember 2026 |
 | Status Dokumen | Draft |
 | Penyusun / Reviewer | [Nama Anggota] / [Nama Reviewer] |
 
@@ -65,10 +65,3 @@ Klasifikasi hasil saat eksekusi:
 | Gagal (Fail) | - |
 | Diblokir (Blocked) | - |
 | Kesimpulan Umum | - |
-
-## 6. Persetujuan (Sign-off)
-
-| Peran | Nama | Tanggal | Persetujuan |
-|---|---|---|---|
-| QA / Tester | | | |
-| Reviewer / PIC K01 | | | |
